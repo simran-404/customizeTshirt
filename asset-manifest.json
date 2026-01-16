@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/customizeTshirt/static/css/main.e6c13ad2.css",
+    "main.js": "/customizeTshirt/static/js/main.70475e33.js",
+    "static/js/453.b80020d1.chunk.js": "/customizeTshirt/static/js/453.b80020d1.chunk.js",
+    "static/media/tshirt.png": "/customizeTshirt/static/media/tshirt.63877fbf4312c6869b3d.png",
+    "index.html": "/customizeTshirt/index.html",
+    "main.e6c13ad2.css.map": "/customizeTshirt/static/css/main.e6c13ad2.css.map",
+    "main.70475e33.js.map": "/customizeTshirt/static/js/main.70475e33.js.map",
+    "453.b80020d1.chunk.js.map": "/customizeTshirt/static/js/453.b80020d1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.70475e33.js"
+  ]
+}
